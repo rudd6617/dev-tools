@@ -127,7 +127,7 @@
 	<div class="space-y-4">
 		<div class="grid gap-4 md:grid-cols-3">
 			<div class="flex flex-col gap-1">
-				<label class="text-sm font-medium">Date & Time</label>
+				<span class="text-sm font-medium">Date & Time</span>
 				<input
 					type="datetime-local"
 					bind:value={dateInput}
@@ -136,7 +136,7 @@
 			</div>
 
 			<div class="flex flex-col gap-1">
-				<label class="text-sm font-medium">Source Timezone</label>
+				<span class="text-sm font-medium">Source Timezone</span>
 				<select
 					bind:value={sourceTimezone}
 					class="rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] px-3 py-2 text-sm outline-none focus:border-[var(--color-accent)]"
@@ -148,7 +148,7 @@
 			</div>
 
 			<div class="flex flex-col gap-1">
-				<label class="text-sm font-medium">Target Timezone</label>
+				<span class="text-sm font-medium">Target Timezone</span>
 				<select
 					bind:value={targetTimezone}
 					class="rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] px-3 py-2 text-sm outline-none focus:border-[var(--color-accent)]"

@@ -49,7 +49,7 @@
 		<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
 			{#each propertyOptions as opt}
 				<div class="space-y-1.5">
-					<label class="text-xs font-medium text-[var(--color-text-secondary)]">{opt.label}</label>
+					<span class="text-xs font-medium text-[var(--color-text-secondary)]">{opt.label}</span>
 					<select
 						value={getPropValue(opt.prop)}
 						onchange={(e) => setPropValue(opt.prop, e.currentTarget.value)}
@@ -65,7 +65,7 @@
 
 		<div class="flex flex-wrap items-center gap-4">
 			<div class="flex items-center gap-2">
-				<label class="text-sm font-medium">Gap</label>
+				<span class="text-sm font-medium">Gap</span>
 				<input
 					type="range"
 					min="0"
@@ -77,7 +77,7 @@
 			</div>
 
 			<div class="flex items-center gap-2">
-				<label class="text-sm font-medium">Items</label>
+				<span class="text-sm font-medium">Items</span>
 				<button
 					onclick={() => { if (itemCount > 1) itemCount--; }}
 					class="rounded-md border border-[var(--color-border)] px-2 py-0.5 text-sm hover:bg-[var(--color-bg-secondary)]"
@@ -91,7 +91,7 @@
 		</div>
 
 		<div>
-			<label class="mb-2 block text-sm font-medium">Preview</label>
+			<span class="mb-2 block text-sm font-medium">Preview</span>
 			<div
 				class="min-h-[200px] rounded-lg border-2 border-dashed border-[var(--color-border)] p-4"
 				style="display: flex; flex-direction: {direction}; justify-content: {justifyContent}; align-items: {alignItems}; flex-wrap: {flexWrap}; gap: {gap}px;"
@@ -109,7 +109,7 @@
 
 		<div>
 			<div class="mb-1.5 flex items-center justify-between">
-				<label class="text-sm font-medium">CSS</label>
+				<span class="text-sm font-medium">CSS</span>
 				<CopyButton text={cssCode} />
 			</div>
 			<pre

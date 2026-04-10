@@ -74,7 +74,7 @@
 	<div class="space-y-6">
 		<div class="flex flex-wrap items-end gap-4">
 			<div class="space-y-1.5">
-				<label class="text-sm font-medium">Foreground</label>
+				<span class="text-sm font-medium">Foreground</span>
 				<div class="flex items-center gap-2">
 					<input
 						type="color"
@@ -97,7 +97,7 @@
 			</button>
 
 			<div class="space-y-1.5">
-				<label class="text-sm font-medium">Background</label>
+				<span class="text-sm font-medium">Background</span>
 				<div class="flex items-center gap-2">
 					<input
 						type="color"

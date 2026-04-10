@@ -102,7 +102,7 @@
 
 		{#if originalFile}
 			<div class="flex flex-col gap-1">
-				<label class="text-sm font-medium">Quality: {quality}%</label>
+				<span class="text-sm font-medium">Quality: {quality}%</span>
 				<input type="range" bind:value={quality} min="1" max="100" class="w-full max-w-xs" />
 			</div>
 

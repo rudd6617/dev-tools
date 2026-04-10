@@ -137,7 +137,7 @@
 		{#if output}
 			<div class="flex flex-col gap-1.5">
 				<div class="flex items-center justify-between">
-					<label class="text-sm font-medium">Output</label>
+					<span class="text-sm font-medium">Output</span>
 					<CopyButton text={output} />
 				</div>
 				<textarea

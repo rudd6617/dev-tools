@@ -48,15 +48,15 @@
 	<div class="space-y-4">
 		<div class="flex flex-wrap items-center gap-4">
 			<div class="space-y-1">
-				<label class="text-xs font-medium text-[var(--color-text-secondary)]">Dialect</label>
+				<span class="text-xs font-medium text-[var(--color-text-secondary)]">Dialect</span>
 				<ToggleGroup options={dialectOptions} bind:value={dialect} />
 			</div>
 			<div class="space-y-1">
-				<label class="text-xs font-medium text-[var(--color-text-secondary)]">Indent</label>
+				<span class="text-xs font-medium text-[var(--color-text-secondary)]">Indent</span>
 				<ToggleGroup options={indentOptions} bind:value={indent} />
 			</div>
 			<div class="space-y-1">
-				<label class="text-xs font-medium text-[var(--color-text-secondary)]">Keywords</label>
+				<span class="text-xs font-medium text-[var(--color-text-secondary)]">Keywords</span>
 				<ToggleGroup options={uppercaseOptions} bind:value={uppercase} />
 			</div>
 		</div>

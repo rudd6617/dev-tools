@@ -71,7 +71,7 @@
 
 		{#if mode === 'toBase64'}
 			<div class="flex flex-col gap-1.5">
-				<label class="text-sm font-medium">Select Image</label>
+				<span class="text-sm font-medium">Select Image</span>
 				<input
 					type="file"
 					accept="image/*"
@@ -88,7 +88,7 @@
 
 				<div class="flex flex-col gap-1.5">
 					<div class="flex items-center justify-between">
-						<label class="text-sm font-medium">Base64 String</label>
+						<span class="text-sm font-medium">Base64 String</span>
 						<CopyButton text={base64Output} />
 					</div>
 					<textarea
@@ -101,7 +101,7 @@
 
 				<div class="flex flex-col gap-1.5">
 					<div class="flex items-center justify-between">
-						<label class="text-sm font-medium">Data URI</label>
+						<span class="text-sm font-medium">Data URI</span>
 						<CopyButton text={dataUri} />
 					</div>
 					<textarea
@@ -114,7 +114,7 @@
 			{/if}
 		{:else}
 			<div class="flex flex-col gap-1.5">
-				<label class="text-sm font-medium">Base64 / Data URI</label>
+				<span class="text-sm font-medium">Base64 / Data URI</span>
 				<textarea
 					bind:value={base64Input}
 					placeholder="Paste base64 string or data URI..."

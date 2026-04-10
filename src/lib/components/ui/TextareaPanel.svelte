@@ -27,7 +27,7 @@
 <div class="grid gap-4 md:grid-cols-2">
 	<div class="flex flex-col gap-1.5">
 		<div class="flex items-center justify-between">
-			<label class="text-sm font-medium">{inputLabel}</label>
+			<span class="text-sm font-medium">{inputLabel}</span>
 			{#if swappable && onswap}
 				<button
 					onclick={onswap}
@@ -47,7 +47,7 @@
 
 	<div class="flex flex-col gap-1.5">
 		<div class="flex items-center justify-between">
-			<label class="text-sm font-medium">{outputLabel}</label>
+			<span class="text-sm font-medium">{outputLabel}</span>
 			<CopyButton text={outputValue} />
 		</div>
 		<textarea

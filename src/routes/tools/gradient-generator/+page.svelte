@@ -87,7 +87,7 @@
 
 			{#if gradientType === 'linear'}
 				<div class="flex items-center gap-2">
-					<label class="text-sm font-medium">Angle</label>
+					<span class="text-sm font-medium">Angle</span>
 					<input
 						type="range"
 						min="0"
@@ -102,7 +102,7 @@
 
 		<div class="space-y-2">
 			<div class="flex items-center justify-between">
-				<label class="text-sm font-medium">Color Stops</label>
+				<span class="text-sm font-medium">Color Stops</span>
 				<button
 					onclick={addStop}
 					class="rounded-md border border-[var(--color-border)] px-2 py-1 text-xs hover:bg-[var(--color-bg-secondary)]"
@@ -144,7 +144,7 @@
 		</div>
 
 		<div>
-			<label class="mb-2 block text-sm font-medium">Preview</label>
+			<span class="mb-2 block text-sm font-medium">Preview</span>
 			<div
 				class="h-48 w-full rounded-lg border border-[var(--color-border)]"
 				style="background: {gradientCSS};"
@@ -153,7 +153,7 @@
 
 		<div>
 			<div class="mb-1.5 flex items-center justify-between">
-				<label class="text-sm font-medium">CSS</label>
+				<span class="text-sm font-medium">CSS</span>
 				<CopyButton text={cssCode} />
 			</div>
 			<pre
@@ -162,7 +162,7 @@
 		</div>
 
 		<div>
-			<label class="mb-2 block text-sm font-medium">Presets</label>
+			<span class="mb-2 block text-sm font-medium">Presets</span>
 			<div class="flex flex-wrap gap-2">
 				{#each presets as preset}
 					<button

@@ -61,7 +61,7 @@
 <ToolPageWrapper>
 	<div class="space-y-4">
 		<div class="flex flex-col gap-1.5">
-			<label class="text-sm font-medium">Content</label>
+			<span class="text-sm font-medium">Content</span>
 			<textarea
 				bind:value={text}
 				placeholder="Enter text or URL..."
@@ -72,22 +72,22 @@
 
 		<div class="flex flex-wrap items-end gap-4">
 			<div class="flex flex-col gap-1">
-				<label class="text-xs text-[var(--color-text-secondary)]">Size: {size}px</label>
+				<span class="text-xs text-[var(--color-text-secondary)]">Size: {size}px</span>
 				<input type="range" bind:value={size} min="128" max="1024" step="32" class="w-40" />
 			</div>
 
 			<div class="flex flex-col gap-1">
-				<label class="text-xs text-[var(--color-text-secondary)]">Error Correction</label>
+				<span class="text-xs text-[var(--color-text-secondary)]">Error Correction</span>
 				<ToggleGroup options={errorOptions} bind:value={errorLevel} />
 			</div>
 
 			<div class="flex flex-col gap-1">
-				<label class="text-xs text-[var(--color-text-secondary)]">Foreground</label>
+				<span class="text-xs text-[var(--color-text-secondary)]">Foreground</span>
 				<input type="color" bind:value={fgColor} class="h-8 w-10 cursor-pointer rounded border border-[var(--color-border)]" />
 			</div>
 
 			<div class="flex flex-col gap-1">
-				<label class="text-xs text-[var(--color-text-secondary)]">Background</label>
+				<span class="text-xs text-[var(--color-text-secondary)]">Background</span>
 				<input type="color" bind:value={bgColor} class="h-8 w-10 cursor-pointer rounded border border-[var(--color-border)]" />
 			</div>
 		</div>

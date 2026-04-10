@@ -35,23 +35,23 @@
 		<!-- Input Fields -->
 		<div class="grid gap-3 md:grid-cols-2">
 			<div class="flex flex-col gap-1">
-				<label class="text-sm font-medium">og:title</label>
+				<span class="text-sm font-medium">og:title</span>
 				<input type="text" bind:value={title} class="rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] px-3 py-2 text-sm outline-none focus:border-[var(--color-accent)]" />
 			</div>
 			<div class="flex flex-col gap-1">
-				<label class="text-sm font-medium">og:site_name</label>
+				<span class="text-sm font-medium">og:site_name</span>
 				<input type="text" bind:value={siteName} class="rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] px-3 py-2 text-sm outline-none focus:border-[var(--color-accent)]" />
 			</div>
 			<div class="flex flex-col gap-1 md:col-span-2">
-				<label class="text-sm font-medium">og:description</label>
+				<span class="text-sm font-medium">og:description</span>
 				<textarea bind:value={description} rows="2" class="rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] px-3 py-2 text-sm outline-none focus:border-[var(--color-accent)]"></textarea>
 			</div>
 			<div class="flex flex-col gap-1">
-				<label class="text-sm font-medium">og:image (URL)</label>
+				<span class="text-sm font-medium">og:image (URL)</span>
 				<input type="text" bind:value={image} class="rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] px-3 py-2 text-sm outline-none focus:border-[var(--color-accent)]" />
 			</div>
 			<div class="flex flex-col gap-1">
-				<label class="text-sm font-medium">og:url</label>
+				<span class="text-sm font-medium">og:url</span>
 				<input type="text" bind:value={url} class="rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] px-3 py-2 text-sm outline-none focus:border-[var(--color-accent)]" />
 			</div>
 		</div>
@@ -116,7 +116,7 @@
 		<!-- Generated Meta Tags -->
 		<div class="flex flex-col gap-1.5">
 			<div class="flex items-center justify-between">
-				<label class="text-sm font-medium">Generated Meta Tags</label>
+				<span class="text-sm font-medium">Generated Meta Tags</span>
 				<CopyButton text={metaTags} />
 			</div>
 			<textarea

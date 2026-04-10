@@ -161,7 +161,7 @@
 <ToolPageWrapper>
 	<div class="space-y-4">
 		<div class="flex flex-col gap-1.5">
-			<label class="text-sm font-medium">cURL Command</label>
+			<span class="text-sm font-medium">cURL Command</span>
 			<textarea
 				bind:value={input}
 				placeholder={'curl -X POST https://api.example.com/data \\\n  -H "Content-Type: application/json" \\\n  -d \'{"key": "value"}\''}

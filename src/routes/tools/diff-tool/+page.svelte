@@ -55,7 +55,7 @@
 	<div class="space-y-4">
 		<div class="grid gap-4 md:grid-cols-2">
 			<div class="flex flex-col gap-1.5">
-				<label class="text-sm font-medium">Original</label>
+				<span class="text-sm font-medium">Original</span>
 				<textarea
 					bind:value={original}
 					placeholder="Paste original text..."
@@ -64,7 +64,7 @@
 				></textarea>
 			</div>
 			<div class="flex flex-col gap-1.5">
-				<label class="text-sm font-medium">Modified</label>
+				<span class="text-sm font-medium">Modified</span>
 				<textarea
 					bind:value={modified}
 					placeholder="Paste modified text..."
